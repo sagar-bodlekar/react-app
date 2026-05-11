@@ -1,0 +1,8 @@
+/* Contact Us page styling */
+.contact-page { padding: 40px; max-width: 800px; margin: 0 auto; }
+.hero-section { text-align: center; margin-bottom: 30px; }
+.contact-form { display: flex; flex-direction: column; gap: 15px; }
+.contact-form label { font-weight: bold; }
+.contact-form input, .contact-form textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+.contact-form button { padding: 12px 20px; background: #e31243; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+.contact-form button:hover { background: #c00; }

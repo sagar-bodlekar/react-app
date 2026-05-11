@@ -1,0 +1,47 @@
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  padding: 20px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.marquee p {
+  display: inline-block;
+  animation: marquee-scroll 20s linear infinite;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  letter-spacing: 3px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0) perspective(500px) rotateY(0deg);
+  }
+  25% {
+    transform: translateX(-25vw) perspective(500px) rotateY(5deg);
+  }
+  50% {
+    transform: translateX(-50vw) perspective(500px) rotateY(0deg);
+  }
+  75% {
+    transform: translateX(-75vw) perspective(500px) rotateY(-5deg);
+  }
+  100% {
+    transform: translateX(-100vw) perspective(500px) rotateY(0deg);
+  }
+}
+
+.marquee p::before,
+.marquee p::after {
+  content: '★';
+  margin: 0 30px;
+  animation: sparkle 1s ease-in-out infinite alternate;
+}
+
+@keyframes sparkle {
+  0% { opacity: 0.5; transform: scale(1) rotate(0deg); }
+  100% { opacity: 1; transform: scale(1.3) rotate(180deg); }
+}

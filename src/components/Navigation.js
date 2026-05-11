@@ -18,15 +18,27 @@ const Navigation = () => {
                     <ul className="flex items-center">
                         <li><Link to="/">Home</Link></li>
                         <li className="ml-6"><Link to="/about">About</Link></li>
-                        <li className="ml-6"><Link to="/project">
+                        <li className="ml-6"><Link to="/services">
                             <div style={projectStyle}>
-                                <span className="mt-4.5">
-                                    Projects
-                                </span>
+                                <span className="mt-4.5">Services</span>
+                            </div>
+                        </Link></li>
+                        <li className="ml-6"><Link to="/projects">
+                            <div style={projectStyle}>
+                                <span className="mt-4.5">Projects</span>
                                 <img className="ml-2" src="/images/projects.png" alt="project-icon" />
                             </div>
-                        </Link>
-                        </li>
+                        </Link></li>
+                        <li className="ml-6"><Link to="/aboutme">
+                            <div style={projectStyle}>
+                                <span className="mt-4.5">About Me</span>
+                            </div>
+                        </Link></li>
+                        <li className="ml-6"><Link to="/contact">
+                            <div style={projectStyle}>
+                                <span className="mt-4.5">Contact Us</span>
+                            </div>
+                        </Link></li>
                     </ul>
 
                 </nav>
